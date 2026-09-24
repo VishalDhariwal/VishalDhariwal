@@ -131,7 +131,7 @@ Full platform for running eFootball tournaments — brackets, players, organizer
 -->
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VishalDhariwal&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VishalDhariwal&theme=github_dark&v=2" />
 </p>
 
 <p align="center">
